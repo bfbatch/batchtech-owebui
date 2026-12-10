@@ -13,16 +13,18 @@ on:
     - cron: '0 6 * * 1'
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
         with:
+          persist-credentials: false
           fetch-depth: 0
       - name: Find the latest upstream release
         id: up
@@ -104,6 +106,8 @@ jobs:
           RESULT: ${{ steps.merge.outputs.result }}
           BUILD: ${{ steps.build.outcome }}
         run: |
+          # Credentials are not persisted by checkout, so the upstream code built above never sees the token.
+          gh auth setup-git
           git push origin "sync/$TAG"
           notes="https://github.com/open-webui/open-webui/releases/tag/$TAG"
           title="Merge Open WebUI $TAG"
