@@ -67,7 +67,7 @@
  },
  {
   "name": "anthropic",
-  "version": "0.86.0",
+  "version": "0.87.0",
   "license": "MIT License",
   "url": "https://pypi.org/project/anthropic/"
  },
@@ -109,7 +109,7 @@
  },
  {
   "name": "Authlib",
-  "version": "1.7.2",
+  "version": "1.9.11",
   "license": "BSD License",
   "url": "https://pypi.org/project/authlib/"
  },
@@ -223,7 +223,7 @@
  },
  {
   "name": "certifi",
-  "version": "2026.10.23",
+  "version": "2026.11.20",
   "license": "Mozilla Public License 2.0 (MPL 2.0)",
   "url": "https://pypi.org/project/certifi/"
  },
@@ -283,7 +283,7 @@
  },
  {
   "name": "cryptography",
-  "version": "48.0.1",
+  "version": "51.0.1",
   "license": "Apache-2.0 OR BSD-3-Clause",
   "url": "https://pypi.org/project/cryptography/"
  },
@@ -295,7 +295,7 @@
  },
  {
   "name": "datasets",
-  "version": "4.0.0",
+  "version": "5.2.0",
   "license": "Apache Software License",
   "url": "https://pypi.org/project/datasets/"
  },
@@ -397,7 +397,7 @@
  },
  {
   "name": "filelock",
-  "version": "3.32.7",
+  "version": "4.4.2",
   "license": "MIT",
   "url": "https://pypi.org/project/filelock/"
  },
@@ -421,8 +421,8 @@
  },
  {
   "name": "fsspec",
-  "version": "2025.3.0",
-  "license": "BSD License",
+  "version": "2026.9.0",
+  "license": "BSD-3-Clause",
   "url": "https://pypi.org/project/fsspec/"
  },
  {
@@ -541,7 +541,7 @@
  },
  {
   "name": "httpcore2",
-  "version": "2.16.0",
+  "version": "2.18.0",
   "license": "BSD-3-Clause",
   "url": "https://pypi.org/project/httpcore2/"
  },
@@ -559,7 +559,7 @@
  },
  {
   "name": "httpx2",
-  "version": "2.16.0",
+  "version": "2.18.0",
   "license": "BSD-3-Clause",
   "url": "https://pypi.org/project/httpx2/"
  },
@@ -637,7 +637,7 @@
  },
  {
   "name": "joserfc",
-  "version": "1.7.4",
+  "version": "1.7.6",
   "license": "BSD License",
   "url": "https://pypi.org/project/joserfc/"
  },
@@ -697,8 +697,8 @@
  },
  {
   "name": "langsmith",
-  "version": "0.14.17",
-  "license": "MIT License",
+  "version": "0.16.11",
+  "license": "MIT",
   "url": "https://pypi.org/project/langsmith/"
  },
  {
@@ -715,7 +715,7 @@
  },
  {
   "name": "lxml",
-  "version": "6.1.1",
+  "version": "6.2.0",
   "license": "BSD-3-Clause",
   "url": "https://pypi.org/project/lxml/"
  },
@@ -762,6 +762,12 @@
   "url": "https://pypi.org/project/mdurl/"
  },
  {
+  "name": "meteorjson",
+  "version": "3.13.0",
+  "license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+  "url": "https://pypi.org/project/meteorjson/"
+ },
+ {
   "name": "mmh3",
   "version": "5.3.1",
   "license": "MIT License",
@@ -769,7 +775,7 @@
  },
  {
   "name": "msal",
-  "version": "1.39.0",
+  "version": "1.40.0",
   "license": "MIT License",
   "url": "https://pypi.org/project/msal/"
  },
@@ -877,115 +883,127 @@
  },
  {
   "name": "opentelemetry-api",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-api/"
  },
  {
+  "name": "opentelemetry-exporter-http-transport",
+  "version": "0.66b2",
+  "license": "Apache-2.0",
+  "url": "https://pypi.org/project/opentelemetry-exporter-http-transport/"
+ },
+ {
   "name": "opentelemetry-exporter-otlp",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-exporter-otlp/"
  },
  {
+  "name": "opentelemetry-exporter-otlp-common",
+  "version": "0.66b2",
+  "license": "Apache-2.0",
+  "url": "https://pypi.org/project/opentelemetry-exporter-otlp-common/"
+ },
+ {
   "name": "opentelemetry-exporter-otlp-proto-common",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/"
  },
  {
   "name": "opentelemetry-exporter-otlp-proto-grpc",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-grpc/"
  },
  {
   "name": "opentelemetry-exporter-otlp-proto-http",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-exporter-otlp-proto-http/"
  },
  {
   "name": "opentelemetry-instrumentation",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation/"
  },
  {
   "name": "opentelemetry-instrumentation-aiohttp-client",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-aiohttp-client/"
  },
  {
   "name": "opentelemetry-instrumentation-asgi",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-asgi/"
  },
  {
   "name": "opentelemetry-instrumentation-fastapi",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-fastapi/"
  },
  {
   "name": "opentelemetry-instrumentation-httpx",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-httpx/"
  },
  {
   "name": "opentelemetry-instrumentation-logging",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-logging/"
  },
  {
   "name": "opentelemetry-instrumentation-redis",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-redis/"
  },
  {
   "name": "opentelemetry-instrumentation-requests",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-requests/"
  },
  {
   "name": "opentelemetry-instrumentation-sqlalchemy",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-sqlalchemy/"
  },
  {
   "name": "opentelemetry-instrumentation-system-metrics",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-instrumentation-system-metrics/"
  },
  {
   "name": "opentelemetry-proto",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-proto/"
  },
  {
   "name": "opentelemetry-sdk",
-  "version": "1.44.0",
+  "version": "1.45.2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-sdk/"
  },
  {
   "name": "opentelemetry-semantic-conventions",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-semantic-conventions/"
  },
  {
   "name": "opentelemetry-util-http",
-  "version": "0.65b0",
+  "version": "0.66b2",
   "license": "Apache-2.0",
   "url": "https://pypi.org/project/opentelemetry-util-http/"
  },
@@ -1117,8 +1135,8 @@
  },
  {
   "name": "pyarrow",
-  "version": "20.0.0",
-  "license": "Apache Software License",
+  "version": "26.0.1",
+  "license": "Apache-2.0",
   "url": "https://pypi.org/project/pyarrow/"
  },
  {
@@ -1165,13 +1183,13 @@
  },
  {
   "name": "pydantic",
-  "version": "2.13.4",
+  "version": "2.14.2",
   "license": "MIT",
   "url": "https://pypi.org/project/pydantic/"
  },
  {
   "name": "pydantic_core",
-  "version": "2.46.4",
+  "version": "2.50.2",
   "license": "MIT",
   "url": "https://pypi.org/project/pydantic-core/"
  },
@@ -1219,7 +1237,7 @@
  },
  {
   "name": "PyJWT",
-  "version": "2.13.0",
+  "version": "2.15.1",
   "license": "MIT",
   "url": "https://pypi.org/project/pyjwt/"
  },
@@ -1243,7 +1261,7 @@
  },
  {
   "name": "pypdf",
-  "version": "6.21.2",
+  "version": "7.3.1",
   "license": "BSD-3-Clause",
   "url": "https://pypi.org/project/pypdf/"
  },
@@ -1375,7 +1393,7 @@
  },
  {
   "name": "regex",
-  "version": "2026.5.9",
+  "version": "2026.8.31",
   "license": "Apache-2.0 AND CNRI-Python",
   "url": "https://pypi.org/project/regex/"
  },
@@ -1435,8 +1453,8 @@
  },
  {
   "name": "sentence-transformers",
-  "version": "5.5.1",
-  "license": "Apache Software License",
+  "version": "5.6.0",
+  "license": "Apache-2.0",
   "url": "https://pypi.org/project/sentence-transformers/"
  },
  {
@@ -1501,13 +1519,13 @@
  },
  {
   "name": "soupsieve",
-  "version": "4.0.1",
+  "version": "4.1.4",
   "license": "MIT",
   "url": "https://pypi.org/project/soupsieve/"
  },
  {
   "name": "SQLAlchemy",
-  "version": "2.0.50",
+  "version": "2.0.59",
   "license": "MIT",
   "url": "https://pypi.org/project/sqlalchemy/"
  },
@@ -1567,7 +1585,7 @@
  },
  {
   "name": "transformers",
-  "version": "5.5.4",
+  "version": "5.14.0",
   "license": "Apache 2.0 License",
   "url": "https://pypi.org/project/transformers/"
  },
